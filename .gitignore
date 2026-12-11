@@ -1,0 +1,20 @@
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+Aliyan_Project.md
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
